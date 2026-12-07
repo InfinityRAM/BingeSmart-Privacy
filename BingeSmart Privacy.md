@@ -8,7 +8,7 @@ BingeSmart ("we", "our", or "the extension") respects your privacy. BingeSmart d
 
 ## 2. Information Processed
 - **Search Queries & Region Selection:** When you search for a movie or TV show (or right-click selected text to search), the title query is sent to our backend API proxy (`https://binge-smart.vercel.app/*`) only to fetch movies, TV shows, and availability metadata from The Movie Database (TMDB).
- **Local Watchlist Storage:** Your watchlist titles are stored locally on your device using browser local storage. So your watchlist persists between browser sessions. This data never leaves your browser.
+- **Local Watchlist Storage:** Your watchlist titles are stored locally on your device using browser local storage. So your watchlist persists between browser sessions. This data never leaves your browser.
 
 ## 3. Data Retention & Security
 We do not maintain user profiles or store personal identifiers on our servers. All communication between the extension and our backend proxy occurs over encrypted HTTPS connections.
