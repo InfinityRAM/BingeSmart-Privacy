@@ -1,7 +1,7 @@
 # Privacy Policy for BingeSmart
 
-**Effective Date:** December 7, 2026
-**Publisher**: Infinity RAM
+-**Effective Date:** December 7, 2026
+-**Publisher**: Infinity RAM
 
 ## 1. Overview
 BingeSmart ("we", "our", or "the extension") respects your privacy. BingeSmart does not require user accounts, does not track your browsing history, and does not sell or share personal data with third parties or advertisers.
